@@ -1,0 +1,92 @@
+
+<div class="dashboard-layout">
+
+  <aside class="sidebar">
+    <h2>₹ SmartFinance</h2>
+
+    <nav>
+      <a class="active">Dashboard</a>
+      <a>Income</a>
+      <a>Expenses</a>
+      <a>Budget</a>
+      <a>Reports</a>
+    </nav>
+
+    <button class="logout-btn">Logout</button>
+  </aside>
+
+  <main class="main-content">
+
+    <h1>Welcome, {{ user?.fullName }}! 👋</h1>
+    <p>{{ user?.email }}</p>
+
+
+<div class="summary-cards">
+
+  <div class="summary-card balance">
+    <p>Total Balance</p>
+    <h2>₹0.00</h2>
+    <span>Available Balance</span>
+  </div>
+
+  <div class="summary-card income">
+    <p>Total Income</p>
+    <h2>₹0.00</h2>
+    <span>This Month</span>
+  </div>
+
+  <div class="summary-card expense">
+    <p>Total Expenses</p>
+    <h2>₹0.00</h2>
+    <span>This Month</span>
+  </div>
+
+</div>
+
+
+<div class="transactions-section">
+
+  <div class="section-header">
+    <h2>Recent Transactions</h2>
+    <a>View All</a>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Description</th>
+        <th>Category</th>
+        <th>Date</th>
+        <th>Amount</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Monthly Salary</td>
+        <td>Income</td>
+        <td>01 Dec 2026</td>
+        <td class="income-text">+ ₹25,000</td>
+      </tr>
+
+      <tr>
+        <td>Shopping</td>
+        <td>Personal</td>
+        <td>03 Dec 2026</td>
+        <td class="expense-text">- ₹2,000</td>
+      </tr>
+
+      <tr>
+        <td>Electricity Bill</td>
+        <td>Bills</td>
+        <td>05 Dec 2026</td>
+        <td class="expense-text">- ₹1,200</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+  </main>
+
+</div>
